@@ -24,7 +24,7 @@ fickling==0.1.12
 filelock==3.32.4
 fonttools==4.64.0
 fsspec==2026.7.0
-gdown==6.4.0
+gdown==6.5.2
 googleapis-common-protos==1.75.4
 gql==4.4.0
 graphql-core==3.3.0
